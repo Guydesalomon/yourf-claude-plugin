@@ -15,3 +15,9 @@ Privacy: https://yourf.com/privacy · Terms: https://yourf.com/terms · Support:
 ```
 /plugin install yourf-mail --marketplace Guydesalomon/yourf-claude-plugin
 ```
+
+## Links
+
+- [Privacy policy](https://yourf.com/privacy)
+- [Terms of service](https://yourf.com/terms)
+- [Support](https://yourf.com/support)
