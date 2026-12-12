@@ -1,7 +1,7 @@
 {
   "name": "yourf-mail",
-  "version": "1.2.0",
-  "description": "Search, sort, draft and send YourF mail, manage calendar, meetings, chess, messages, Teams and private notes. Every change needs your approval in YourF.",
+  "version": "1.2.1",
+  "description": "Read, search and organise your YourF mail, calendar, meetings, messages, Teams and notes. Can send email and messages, invite people, move mail to Trash, unsubscribe and end meetings, each only after you approve it in YourF. No payments.",
   "author": {
     "name": "YOURF SAS",
     "url": "https://yourf.com"
