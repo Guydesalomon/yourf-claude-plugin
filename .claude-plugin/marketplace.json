@@ -1,0 +1,13 @@
+{
+  "name": "yourf",
+  "owner": {
+    "name": "YOURF SAS"
+  },
+  "plugins": [
+    {
+      "name": "yourf-mail",
+      "source": "./",
+      "description": "Search, sort, draft and send YourF mail, manage calendar, meetings, chess, messages, Teams and private notes. Every change needs your approval in YourF."
+    }
+  ]
+}

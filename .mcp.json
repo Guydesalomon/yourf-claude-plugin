@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "yourf-mail": { "type": "http", "url": "https://yourf.com/mcp" }
+  }
+}
