@@ -8,7 +8,6 @@ Install the plugin, then connect the `yourf-mail` server and approve the permiss
 ## Limits
 Google-connected mail, encrypted chats, shared notes and attachment contents are not available. Meeting invitations go to YourF accounts only.
 
-Privacy: https://yourf.com/privacy · Terms: https://yourf.com/terms · Support: https://yourf.com/support
 
 ## Install in Claude Code
 
